@@ -1,0 +1,1 @@
+import React from 'react'; export default function Input(p){return <input className='input' {...p} />}
